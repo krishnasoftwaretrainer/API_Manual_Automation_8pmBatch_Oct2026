@@ -1,3 +1,830 @@
+API Testing:
+-----------
+https://reqres.in/: Open
+
+https://restful-api.dev/ : Secured 
+
+Download and Install Postman Tool
+
+This tool we are using to send requests to server, and get responses from server.
+
+Performing api testing by using postman tool is call it as manual testing.
+Interface b/w Client and Server system.
+
+URL: https://restful-api.dev/
+
+URI/URL
+Request Payload: Input JSON 
+Response payload: Output 
+
+{
+
+}
+
+GET: To get data from server.
+	Single User
+	Multiple Users
+https://reqres.in/api/users/2
+
+    "data": {
+        "id": 2,
+        "email": "janet.weaver@reqres.in",
+        "first_name": "Janet",
+        "last_name": "Weaver",
+        "avatar": "https://reqres.in/img/faces/2-image.jpg"
+    },
+------------------
+{
+    "page": 1,
+    "per_page": 6,
+    "total": 12,
+    "total_pages": 2,
+    "data": [
+        {
+            "id": 1,
+            "email": "george.bluth@reqres.in",
+            "first_name": "George",
+            "last_name": "Bluth",
+            "avatar": "https://reqres.in/img/faces/1-image.jpg"
+        },
+        {
+            "id": 2,
+            "email": "janet.weaver@reqres.in",
+            "first_name": "Janet",
+            "last_name": "Weaver",
+            "avatar": "https://reqres.in/img/faces/2-image.jpg"
+        },
+        {
+            "id": 3,
+            "email": "emma.wong@reqres.in",
+            "first_name": "Emma",
+            "last_name": "Wong",
+            "avatar": "https://reqres.in/img/faces/3-image.jpg"
+        },
+        {
+            "id": 4,
+            "email": "eve.holt@reqres.in",
+            "first_name": "Eve",
+            "last_name": "Holt",
+            "avatar": "https://reqres.in/img/faces/4-image.jpg"
+        },
+        {
+            "id": 5,
+            "email": "charles.morris@reqres.in",
+            "first_name": "Charles",
+            "last_name": "Morris",
+            "avatar": "https://reqres.in/img/faces/5-image.jpg"
+        },
+        {
+            "id": 6,
+            "email": "tracey.ramos@reqres.in",
+            "first_name": "Tracey",
+            "last_name": "Ramos",
+            "avatar": "https://reqres.in/img/faces/6-image.jpg"
+        }
+    ],
+    
+{
+    "page": 2,
+    "per_page": 6,
+    "total": 12,
+    "total_pages": 2,
+    "data": [
+        {
+            "id": 7,
+            "email": "michael.lawson@reqres.in",
+            "first_name": "Michael",
+            "last_name": "Lawson",
+            "avatar": "https://reqres.in/img/faces/7-image.jpg"
+        },
+        {
+            "id": 8,
+            "email": "lindsay.ferguson@reqres.in",
+            "first_name": "Lindsay",
+            "last_name": "Ferguson",
+            "avatar": "https://reqres.in/img/faces/8-image.jpg"
+        },
+        {
+            "id": 9,
+            "email": "tobias.funke@reqres.in",
+            "first_name": "Tobias",
+            "last_name": "Funke",
+            "avatar": "https://reqres.in/img/faces/9-image.jpg"
+        },
+        {
+            "id": 10,
+            "email": "byron.fields@reqres.in",
+            "first_name": "Byron",
+            "last_name": "Fields",
+            "avatar": "https://reqres.in/img/faces/10-image.jpg"
+        },
+        {
+            "id": 11,
+            "email": "george.edwards@reqres.in",
+            "first_name": "George",
+            "last_name": "Edwards",
+            "avatar": "https://reqres.in/img/faces/11-image.jpg"
+        },
+        {
+            "id": 12,
+            "email": "rachel.howell@reqres.in",
+            "first_name": "Rachel",
+            "last_name": "Howell",
+            "avatar": "https://reqres.in/img/faces/12-image.jpg"
+        }
+    ],
+    
+
+POST: To store user data in server.
+URL
+Body/Request payload
+{
+"firstname":"Krishna",
+"surname":"Nall"
+}
+
+{
+"name":"Krishna",
+"mobilenumber":1234567890
+}
+
+Response payload:
+{
+    "firstname": "Krishna",
+    "surname": "Nall",
+    "id": "680",
+    "createdAt": "2026-10-02T14:50:42.334Z"
+}
+201 Created: A new resource was created successfully.
+
+https://www.browserstack.com/
+docs/
+/app-live
+/pricing?product=app-live&cycle=annual
+
+PUT: Update all values
+URL: https://reqres.in/api/users/2
+Body/Request payload
+{
+"firstname":"Krishna",
+"surname":"Nall"
+}
+
+{
+"name":"Krishna",
+"mobilenumber":1234567890
+}
+
+Response payload:
+{
+    "email": "krishna@gmail.com",
+    "first_name": "Krishna",
+    "last_name": "Nalla",
+    "avatar": "https://reqres.in/img/faces/2-image.jpg",
+    "updatedAt": "2026-10-02 T15:07:17.396Z",
+}
+200 OK: Request successful. The server has responded as required.
+
+PATCH: Specific values update
+URL: https://reqres.in/api/users/2
+Body/Request payload
+{
+"firstname":"Krishna",
+"surname":"Nall"
+}
+
+{
+"name":"Krishna",
+"mobilenumber":1234567890
+}
+
+Response payload:
+{
+    "first_name": "Ramesh",
+    "updatedAt": "2026-10-02 T15:12:26.334Z",
+}
+200 OK: Request successful. The server has responded as required.
+DELETE:
+URL:https://reqres.in/api/users/2
+204 No Content: There is no content to send for this request except for headers.
+
+309ms
+2.17s
+
+Work Space
+
+Collection
+
+Requests 
+
+https://reqres.in/
+
+TCID	Request Type	URI	Request Payload	Response Payload	Status Code
+1	GET	reqres.in	NA	Returns list of users in a page	200
+2	POST	reqres.in	{
+"name": "pavan",
+"job": "trainer"
+}	{
+"name": "pavan",
+"job": "trainer",
+"id": "411",
+"createdAt": "2022-07-18T02:00:32.846Z"
+}	201
+3	PUT	reqres.in	{
+"name": "pavan",
+"job": "engineer"
+}	{
+"name": "pavan",
+"job": "engineer",
+"updatedAt": "2022-07-18T02:04:09.462Z"
+}	200
+4	DELETE	reqres.in	na	na	204
+
+Status Codes:
+------------
+{
+  "name": "Krishna Laptop",
+  "data": {
+    "brand": "Dell",
+    "price": 50000
+  }
+}
+
+https://reqres.in/api/collections/products/records?project_id=35870
+
+reqres.in/api/users?page=2
+x-api-key
+free_user_3KSC7j5YK2rsC8GCvJJx5VFBn3F
+
+X-Reqres-Env
+prod
+
+{
+  "data": {
+    "name": "iPhone 17",
+    "price": 559.99,
+    "category": "Electronics",
+    "in_stock": false
+  }
+}
+
+
+Variable
+
+Export Collection
+Import Collection
+
+https://reqres.in/api/users/2
+
+Open:Directly 
+Secured:
+
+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
+
+
+
+API Testing:2Ways 
+Server:BackEnd:Database:With UI and Without UI 
+Functional Testing:Manual + Automation[Selenium]
+Web Desktop Mobile
+
+
+API:Manual[Postman] + Automation[Rest Assured]
+CRUD:Database
+
+Selenium with Java 
+Rest Assured:To convert manual requests into automation[Script].
+
+Java:Core Java+Advanced Java 
+
+1991 1995 James Gosling Sun Micro Systems
+First Version of Java:Alpha and Beta 
+OAK Oracle Java 
+Even:March 26 
+Odd:September 27
+
+.exe download install set java path 
+Platform:Advanced:IDE:EclipseIDe 
+Basic Concepts+Data Driven+POM+ Hybrid+TestNG+JUNIT+BDD
+https://www.oracle.com/in/java/technologies/downloads/#jdk27-windows
+
+https://www.eclipse.org/downloads/packages/release/2026-09/r
+
+Project
+
+Package 
+
+Class 
+
+MainMethod
+
+Body
+
+Compile and Excute 
+
+class and object 
+
+Fruit->Mango Banana 
+
+Basic Concepts + OOPS 
+
+Features:I P DA E 
+
+JDK:JVM JRE 
+
+Pre-define User-define:Rules 
+
+Compilation:Checking Errors 
+Execution:Giving or Printing output.  
+
+DataTypes and Variables:
+-------------------
+Variable is an Container[Hold/Store the values]
+Variable Declaration and Initialization[Static & Dynamic]
+
+Syntax:datatype variablename=value;
+		int a=10; static 
+Index:0 to n-1  
+Address:Unique:1001
+Name:
+
+1.Primitive:
+---------
+1.Numeric:
+A.Plain Numbers:567
+a.byte:-128 to 127 1byte  130Error 
+b.short:-32768 to 32767 2byte 
+c.int:4bytes 
+d.long:8bytes
+ 
+byte a=10 1byte
+short a=10; 2bytes
+int a=10; 4bytes
+long a=10; 8bytes
+
+B.Point Values
+a.float:121.1234567890 Round 
+b.double:121.123456789012345
+
+2.Non-Numeric:
+a.boolean:true false
+b.char:'B'  'f'  '6'  '#'
+String:"FDSfgdf34345&^%$"
+
+Dynamic initialization of variable values.
+Scanner Class:
+Methods have 2Types:Static and Instance 
+All scanner methods are Instance methods only.
+Instance methods can access through object only.
+Create Object syntax:
+ClassName ObjName=new ClassName();
+Scanner scan=new Scanner();
+
+Assignment:
+--------
+1.Read and Print Student details cover all primitive datatypes static way.
+2.Read and Print Student details cover all primitive datatypes dynamic way.
+3.Read and Print Employee details cover all primitive datatypes static way.
+4.Read and Print Employee details cover all primitive datatypes dynamic way.
+5.Read and Print Customer details cover all primitive datatypes static way.
+6.Read and Print Customers details cover all primitive datatypes dynamic way.
+
+
+
+2.Non-Primitive:
+----
+Arrays
+Strings 
+Class 
+Object
+OOPS
+
+Java Tokens:
+---------
+1.KeyWords/Reserved/BuiltIn :int float if void class main 52 
+
+2.Identifiers:
+class Addition
+package
+Variable
+int a=10; 
+User-Define:Rules 
+
+3.Literals:
+--------
+int a=10; Value/Literal Integer Float String  Char 
+
+4.Constants:Fixed Values.
+--------
+final:It restrict the re-initialization 
+	 It restrict the re-using if method
+
+5.Variables
+6.DataTypes
+
+7.Comments:
+Single Line://
+Multi Line:/*   */
+
+8.Errors:
+-------
+1.Syntax or CompileTime:
+2.RunTime or Exceptions:
+
+9.Types Conversion or Type Casting:
+--------------------------
+Converting the one datatype value into another datatype.
+
+1.Implicit/Automatic/Widening:Small type to Big type.
+byte-short-char-int-long-float-double
+No data loss: 22 22.0
+
+2.Explicit/Manual/Narrowing:Big type to Small type
+double-float-long-int-char-short-byte
+Data loss
+
+Java Operators:
+-------------
+Operator is an Symbol like + > != && etc..
+These symbols we are using to perform operations on either variables or values like 
+2+3		5>3   
+
+1.Arithmetic:+ - * / %  Integer/Float 
+2.Relational:< > <= >= == != Integer/Float Boolean
+3.Logical:AND && OR && NOT ! Boolean:true false
+			AND 	OR 		NOT 
+true true 	true 	true 	false 
+true false	false	true
+false true	false	true 
+fals false	false	false	true
+ 
+4.Assignment:= a=5;
++=	-=	*=	/=	%=
+a+=5;a=a+5;
+
+b=10;
+a=b+5;
+a=15;
+----
+a=10;
+a+=5;a=a+5;a=15; Normal variable
+
+i++:+1 
+i+2;
+i+=2;i=i+2;
+5.Unary:+ - +5 -10
+
+Increment:++ +1 
+Pre-Increment:++a:
+Post-Increment:b++:
+
+Decrement:-- -1
+Pre-Decrement
+Post-Decrement
+
+6.Ternary: ? :
+
+Control Flow Statements in Java:
+-----------------------
+Sequential flow 
+
+1.Conditional/Branching/Selection:
+A.if() condition:TBS:true FBS:false 
+a.simple-if():TBS Null 
+Syntax:
+if(Condition)
+{
+TBS;
+}
+
+b.if-else():
+Syntax:
+if(Condition)
+{
+TBS;
+}
+else 
+{
+FBS;
+}
+c.else-if() or ladder-if():
+Syntax:
+if(Condition)
+{
+TBS;
+}
+else if(condition)
+{
+TBS;
+}
+else
+{
+FBS;
+}
+
+d.nested-if():
+----------
+Syntax:
+-----
+if(Condition) Outer:T T F 
+{
+if(Condition) Inner:T F 
+{
+Body; TBS;
+}
+else  //Inner 
+{
+FBS;
+}
+}
+else //Outer  
+{
+FBS;
+}
+
+B.switch() condition:
+------------else-if()
+Comparison 
+Syntax:
+------
+switch(Comparison)
+{
+case 1:
+{
+TBS;
+break;
+}
+case 2:
+{
+TBS;
+break;
+}
+default:
+{
+FBS;
+}
+
+2.Looping/Iterative:
+-----------
+Counted Loop:Starting:1 and Ending:10
+for():
+----
+for(InitialValue;Condition;Increment/Decrement)
+{
+Body;
+}
+
+Infinity Loop:ATM 
+while(true)
+{
+Body;
+}
+
+while():
+------
+Syntax:
+-----
+while(true)
+{
+Body;
+}
+Entry-Control:First Condition then execution of body.
+for()
+while()
+
+Exit-Control:First time without condition excutes the body and from second time onwards it will check the condition.
+
+do-while():
+------
+syntax:
+----
+InitialValue;
+do 
+{
+Body;
+Increment;
+{while(Condition);
+
+Nested Loop:
+----------
+for(InitialValue;Condition;Increment/Decrement)
+{//Rows
+for(InitialValue;Condition;Increment/Decrement)
+{//Columns 
+Body;
+}
+}
+
+//Paterns 
+1	2	3	4	5
+1	2	3	4	5	
+1	2	3	4	5	
+1	2	3	4	5	
+1	2	3	4	5	
+
+3.Jumping:
+break:Stop/terminates the excution flow.
+break cannot be used outside of a loop or a switch/if.
+continue:Skip the current iteration. 
+continue cannot be used outside of a loop.
+
+Non-Primitive DataTypes:
+-----------
+1.Arrays
+2.Strings 
+3.Class and Object
+4.OOPS
+
+Arrays:
+------Collection of elements of same datatype.
+int htno=101; 10students
+int htno2=102;
+int htno3=103;
+htno3=104;
+htno3=105;
+
+Syntax:
+datatype variablename[]={Value1,Value2,...};
+int htno[]={101,102,103,104,105,106};
+String snames[]={"Krishna","Ramesh",678};
+float percentages[]={99.99f,88.88f,77.0f};
+
+Static Way and Dynamic Way 
+
+1.Single or One Dimension:SR MC or MR SC 
+2.Two or Double or Multi Dimension:MR MC 
+
+Strings in Java:
+---------------
+Collection of elements of different datatype.
+"ASAdsgdsg232$#%%$&"
+
+1.String Literal 
+2.String new Keyword 
+
+Memory 
+
+a=10 b=10
+name="Krishna"
+
+String Pool Concept:
+
+=:Operator using to assign the value's to variables.
+==:Operator using to compare the memory locations.
+equals():using to compare the values[Case Sensitive].
+
+Basic Concepts:
+OOPS Concepts:
+Methods
+Constructor
+Inheritance 
+Polymorphism
+Method OverLoading
+Method OverRiding
+Data Abstraction
+Interface 
+Encapsulation
+Exception Handling 
+
+OOPS:
+----
+Reusability 
+Readability
+Security 
+
+Methods:Block of Code or Set of Satements 
+
+Method Signature:
+---------
+AccessSpecifer ReturnType MethodName(Parameters_List)
+{
+Body;
+}
+
+Pre-define and User-Define methods have 2types
+1.Static:Class reference
+2.Instance/Non-Static:Object reference
+name.length();
+Scanner scan=new Scanner()
+scan.nextInt();
+
+Method Calling:
+--------
+Using ClassName: ClassName.MethodName();
+Using ObjName:ObjName.MethodName();
+
+
+Error: Main method not found in class oops.Calculator1, please define the main method as:
+   public static void main(String[] args)
+or a JavaFX application class must extend javafx.application.Application
+
+Project:One or more packages and One or more class and One or more methods
+Package:One or more class and One or more methods
+Class:One or more methods 
+
+Sample Method():
+Project Level[public]:Project->Package->Class 
+Package Level[protected]:Package->Class 
+Class Level[private]
+nextInt()
+
+AccessSpecifers or AccessModifiers:
+public:
+Same Package and Same Class
+Same Package and Different Class 
+Different Package and Different Class 
+
+private :
+Same Package and Same Class
+
+protected:
+Same Package and Same Class
+Same Package and Different Class 
+
+default
+
+User-define methods declare 4ways
+------------
+1.Without ReturnType and Without Parameters 
+2.Without ReturnType and With Parameters
+3.With ReturnType and With Parameters
+4.With ReturnType and With Parameters
+
+Constructors and Inheritance
+
+Constructors in Java:
+-------------------
+Sample
+Sample() 
+
+4Pillers of OOPS:
+Inheritance
+Polymorphism
+Data Abstraction
+Encapsulation
+
+Inheritance in Java:
+-----------------
+Parent and Child 
+Child extends Parent
+
+1.Single Level
+2.MultiLevel
+3.Hierarchical 
+4.Multiple
+
+Polymorphism in Java:
+-------------------
+Poly + Morphism =Many Forms 
+
+1.Static or CompileTime:
+Method OverLoading
+One method with different behaviours 
+Multiple methods should declare with same name but different in parameters.
+1.Number of Parameters
+2.Different datatypes
+3.Interchanging of datatypes
+
+2.Dynamic or RunTime:
+Method OverRiding:Inheritance
+Parent class methodname and child class methodname should be same.
+Inherite the child with parent.
+
+Data Abstraction:
+----------------
+Hiding the Implementation 
+FrontEnd:What:Zoom:Parent 
+BackEnd:How 
+
+Declare the only methods at parent class and implement same methods at child class. 
+
+abstract Keyword:0 to 100%
+interface Keyword:100% 
+
+1.100% Data Abstraction:
+2.Multiple Inheritance:
+
+Encapsulation in Java:
+-----------------
+Hiding the Data:private Accessspecifier
+
+Getter Setter 
+get:View set:update/enter 
+
+Banking:Package
+Customer:Class accnum acname bal  Same Class 
+Employee:Class  
+
+Exception Handling:
+----------------
+try{2}
+catch()
+
+Arthametic 
+Nullpointer
+ArrayIndex 
+
+
 //Response response=RestAssured.get("https://qualitythoughtnew-employee-api.onrender.com/employees/6");
 //System.out.println(response.prettyPrint());
 //System.out.println(response.asPrettyString());
@@ -47,6 +874,12 @@ import io.restassured.response.Response;
 import io.restassured.http.Headers;
 import io.restassured.http.Header;
 
+int a=10;
+
+10 
+
+10
+
 POST PUT PATCH
 
 String Data 
@@ -59,15 +892,56 @@ File Upload and Download
 Pagination
 Filtering 
 Sorting 
+10,20 + Binary 
+HLL[HUL]->Binary
+Binary->HUL 
+
+Telugu->Hindi[Serialization]
+Hindi->Telugu[De-Serialization] 
 
 JSON Schema Validation
-Serialization:POJO to JSON 
+Serialization:POJO[Plain Old Java Object] to JSON 
 De-Serialization:JSON to POJO 
 
-Authorizations 
+Servers:Open vs Secured 
 
+Authentication 
+basic Authentication:UserName and Password 
+Digest Authentication:UserName and Password
+Preemptive Authentication:UserName and Password
+
+Bearer Token Authentication
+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
+
+OAuth 2.0
+http://localhost:3000
+http://localhost:3000/auth/callback
+https://github.com/login/oauth/authorize?client_id=Ov23liE8ecGewthwEfLh
+
+https://github.com/login/oauth/authorize?client_id=Ov23liE8ecGewthwEfLh&scope=read:user
+Client ID
+Ov23liE8ecGewthwEfLh
+
+Client secrets
+5382f1ddf0e8f7538353f56ee0d3d5890ac1aebf
+----------
+ "message": "GitHub OAuth successful",
+  "access_token": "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",
+  "token_type": "bearer",
+  "scope": "read:user",
+  "username": "krishnasoftwaretrainer",
+  "name": "QAKRISHNA",
+  "id": 245351481
+}
+--------
+API Key 
+---------------------
 Authentication- Valid or not
 Authorization: Access 
+
+
+---------------------
+https://postman-echo.com/basic-auth
 
 
 https://qualitythoughtnew-employee-api.onrender.com/employees
@@ -195,3 +1069,23 @@ const schema = {
 pm.test("JSON Schema Validation", function () {
     pm.response.to.have.jsonSchema(schema);
 });
+================
+API Chaining:
+------------
+POST->Create->id=44 
+GET->id=44
+PUT->Update->id=44 
+DELETE->id=44
+
+Postman
+RestAssured
+
+{
+    "message": "Employee added successfully",
+    "employee": {
+        "id": 85,
+        "name": "API Chaining",
+        "email": "apichaining@gmail.com",
+        "salary": "17000.00"
+    }
+}
