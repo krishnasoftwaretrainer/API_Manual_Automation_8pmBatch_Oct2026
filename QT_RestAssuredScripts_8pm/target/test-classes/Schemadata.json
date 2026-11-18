@@ -1,0 +1,48 @@
+{
+    "$schema": "http://json-schema.org/draft-06/schema#",
+    "$ref": "#/definitions/Welcome2",
+    "definitions": {
+        "Welcome2": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+                "message": {
+                    "type": "string"
+                },
+                "employee": {
+                    "$ref": "#/definitions/Employee"
+                }
+            },
+            "required": [
+                "employee",
+                "message"
+            ],
+            "title": "Welcome2"
+        },
+        "Employee": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+                "id": {
+                    "type": "integer"
+                },
+                "name": {
+                    "type": "string"
+                },
+                "email": {
+                    "type": "string"
+                },
+                "salary": {
+                    "type": "string"
+                }
+            },
+            "required": [
+                "email",
+                "id",
+                "name",
+                "salary"
+            ],
+            "title": "Employee"
+        }
+    }
+}
