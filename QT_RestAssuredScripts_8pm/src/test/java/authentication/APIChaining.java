@@ -24,7 +24,7 @@ public class APIChaining {
                 .body("{\"name\":\"Sema\",\"email\":\"sema@gmail.com\",\"salary\":60000}")
             .when()
                 .post("/employees");
-
+        
         postResponse.then().log().all();
 
         // Validate POST response
