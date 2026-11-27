@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="REST Assured Hybrid Framework">
+  <test thread-count="5" name="REST Assured Hybrid Framework Test">
+    <classes>
+      <class name="tests.GetEmployeeTest"/>
+      <class name="tests.GetEmployeeByIdTest"/>
+            <class name="tests.CreateEmployeeTest"/>
+                  <class name="tests.UpdateEmployeeTest"/>
+            <class name="tests.DeleteEmployeeTest"/>
+      <class name="tests.DataDrivenEmployeeTest"/>
+
+
+
+
+    </classes>
+  </test> <!-- REST Assured Hybrid Framework Test -->
+</suite> <!-- REST Assured Hybrid Framework -->

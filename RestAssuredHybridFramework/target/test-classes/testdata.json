@@ -1,0 +1,20 @@
+
+{
+    "createEmployee": {
+        "name": "Mohan",
+        "email": "krishna123@gmail.com",
+        "salary": 55000
+    },
+
+    "updateEmployee": {
+        "name": "Krishna Updated",
+        "email": "krishna456@gmail.com",
+        "salary": 65000
+    },
+
+    "employeeIds": [
+        92,
+        93,
+		95
+    ]
+}
